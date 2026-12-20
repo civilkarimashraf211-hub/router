@@ -1,6 +1,6 @@
 {
- "versionCode": 7,
- "versionName": "1.6",
- "url": "https://civilkarimashraf211-hub.github.io/router/router-manager-1.6.apk",
- "notes": "رقم الإصدار بقى ظاهر في أول الشاشة وفي التشخيص، واسم ملف التنزيل فيه رقم الإصدار. التشخيص بيعرض كود الخطأ بس من غير أي بيانات من الراوتر."
+ "versionCode": 8,
+ "versionName": "1.7",
+ "url": "https://civilkarimashraf211-hub.github.io/router/router-manager-1.7.apk",
+ "notes": "مبقاش يعرض أصفار: لو الراوتر رد بقيم فاضية، التطبيق يقول مفيش بيانات ويقول لو كلمة سر الراوتر مش محفوظة. ورقم الإصدار ظاهر في أول الشاشة."
 }

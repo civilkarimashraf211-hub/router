@@ -1,6 +1,6 @@
 {
- "versionCode": 6,
- "versionName": "1.5",
- "url": "https://civilkarimashraf211-hub.github.io/router/router-manager.apk",
- "notes": "شاشة التشخيص بقت تعرض اسم الطلب وحالة الاتصال وكود الخطأ بس، من غير أي رد من الراوتر نفسه، عشان مفيش بيانات دخول تظهر في صورة. تقدر تصوّرها وتبعتها."
+ "versionCode": 7,
+ "versionName": "1.6",
+ "url": "https://civilkarimashraf211-hub.github.io/router/router-manager-1.6.apk",
+ "notes": "رقم الإصدار بقى ظاهر في أول الشاشة وفي التشخيص، واسم ملف التنزيل فيه رقم الإصدار. التشخيص بيعرض كود الخطأ بس من غير أي بيانات من الراوتر."
 }

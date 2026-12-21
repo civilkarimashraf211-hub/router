@@ -1,6 +1,6 @@
 {
- "versionCode": 8,
- "versionName": "1.7",
- "url": "https://civilkarimashraf211-hub.github.io/router/router-manager-1.7.apk",
- "notes": "مبقاش يعرض أصفار: لو الراوتر رد بقيم فاضية، التطبيق يقول مفيش بيانات ويقول لو كلمة سر الراوتر مش محفوظة. ورقم الإصدار ظاهر في أول الشاشة."
+ "versionCode": 9,
+ "versionName": "1.8",
+ "url": "https://civilkarimashraf211-hub.github.io/router/router-manager-1.8.apk",
+ "notes": "تسجيل الدخول بقى بيسأل الراوتر الأول: لو الجلسة مسجلة دخول خلاص بيكمل على طول، ولو محتاج دخول بيجرب SCRAM والطريقة القديمة بالترتيب اللي السوفت وير بيطلبه، وكل محاولة بتظهر في «تشخيص» بالكود."
 }

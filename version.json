@@ -1,6 +1,6 @@
 {
- "versionCode": 13,
- "versionName": "1.12",
- "url": "https://civilkarimashraf211-hub.github.io/router/router-manager-1.12.apk",
- "notes": "التطبيق بقى ياخد توكن الحماية من صفحة الراوتر نفسها زي ما صفحته بتعمل، وده اللي كان مخلي الأجهزة والإعدادات تترفض بكود 100003. ولو الراوتر رفض تاني، التطبيق بيقرا التوكن من الصفحة ويجرب مرة كمان."
+ "versionCode": 14,
+ "versionName": "1.13",
+ "url": "https://civilkarimashraf211-hub.github.io/router/router-manager-1.13.apk",
+ "notes": "توكن الحماية بقى من صفحة الراوتر نفسها زي ما صفحته بتعمل، وطلبات الدخول بقت تتبعت بنفس نوع المحتوى اللي الراوتر بيستقبله (application/xml)."
 }

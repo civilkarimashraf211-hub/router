@@ -1,6 +1,6 @@
 {
- "versionCode": 14,
- "versionName": "1.13",
- "url": "https://civilkarimashraf211-hub.github.io/router/router-manager-1.13.apk",
- "notes": "توكن الحماية بقى من صفحة الراوتر نفسها زي ما صفحته بتعمل، وطلبات الدخول بقت تتبعت بنفس نوع المحتوى اللي الراوتر بيستقبله (application/xml)."
+ "versionCode": 15,
+ "versionName": "1.14",
+ "url": "https://civilkarimashraf211-hub.github.io/router/router-manager-1.14.apk",
+ "notes": "التطبيق بقى يسجل الدخول الأول ويحتفظ بالجلسة وبعدها يقرا البيانات، ولو الدخول فشل بيقول كود الراوتر. و«تشخيص» بقى بيعرض موديل الراوتر والسوفت وير وحالة الجلسة."
 }
